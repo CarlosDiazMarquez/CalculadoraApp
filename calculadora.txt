@@ -1,4 +1,4 @@
 "//Version Base de la Calculadora" 
 [Operacion] Funcion suma implementada
 "[Operacion] Funcion Suma implementada" 
-"[Operacion] Funcion Resta implementada" 
+"[Operacion] Funcion Resta implementada" "[Operacion] Funcion Suma implementada" 
