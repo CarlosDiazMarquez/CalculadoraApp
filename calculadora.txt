@@ -1,1 +1,2 @@
 "//Version Base de la Calculadora" 
+"[Operacion] Funcion Resta implementada" 
